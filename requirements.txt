@@ -1,0 +1,9 @@
+opencv-python
+numpy
+pillow
+pytesseract
+scikit-image
+matplotlib
+torch
+torchvision
+tqdm
